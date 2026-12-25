@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/aarzootyagi/leetcode-questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aarzootyagi/leetcode-questions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0133-clone-graph](https://github.com/aarzootyagi/leetcode-questions/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/aarzootyagi/leetcode-questions/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/aarzootyagi/leetcode-questions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/aarzootyagi/leetcode-questions/tree/master/0841-keys-and-rooms) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0133-clone-graph](https://github.com/aarzootyagi/leetcode-questions/tree/master/0133-clone-graph) |
 | [0301-remove-invalid-parentheses](https://github.com/aarzootyagi/leetcode-questions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/aarzootyagi/leetcode-questions/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/aarzootyagi/leetcode-questions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/aarzootyagi/leetcode-questions/tree/master/0841-keys-and-rooms) |
@@ -412,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/aarzootyagi/leetcode-questions/tree/master/0187-repeated-dna-sequences) |
 | [0338-counting-bits](https://github.com/aarzootyagi/leetcode-questions/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [0868-binary-gap](https://github.com/aarzootyagi/leetcode-questions/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/aarzootyagi/leetcode-questions/tree/master/1009-complement-of-base-10-integer) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/aarzootyagi/leetcode-questions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -910,6 +913,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/aarzootyagi/leetcode-questions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aarzootyagi/leetcode-questions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/aarzootyagi/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/aarzootyagi/leetcode-questions/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/aarzootyagi/leetcode-questions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/aarzootyagi/leetcode-questions/tree/master/0877-stone-game) |
