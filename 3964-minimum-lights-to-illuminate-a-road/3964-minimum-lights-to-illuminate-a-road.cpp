@@ -13,17 +13,13 @@ public:
                 diff[r + 1]--;
             }
         }
-
         int ans = 0, cover = 0, right = -1;
-
         for (int i = 0; i < n; i++) {
             cover += diff[i];
-
             if (cover > 0 || i <= right)
                 continue;
 
             ans++;
-
             int pos = min(n - 1, i + 1);
             right = min(n - 1, pos + 1);
         }
